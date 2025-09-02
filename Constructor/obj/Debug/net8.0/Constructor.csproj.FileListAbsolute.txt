@@ -1,0 +1,14 @@
+E:\code\Constructor\bin\Debug\net8.0\Constructor.exe
+E:\code\Constructor\bin\Debug\net8.0\Constructor.deps.json
+E:\code\Constructor\bin\Debug\net8.0\Constructor.runtimeconfig.json
+E:\code\Constructor\bin\Debug\net8.0\Constructor.dll
+E:\code\Constructor\bin\Debug\net8.0\Constructor.pdb
+E:\code\Constructor\obj\Debug\net8.0\Constructor.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\Constructor\obj\Debug\net8.0\Constructor.AssemblyInfoInputs.cache
+E:\code\Constructor\obj\Debug\net8.0\Constructor.AssemblyInfo.cs
+E:\code\Constructor\obj\Debug\net8.0\Constructor.csproj.CoreCompileInputs.cache
+E:\code\Constructor\obj\Debug\net8.0\Constructor.dll
+E:\code\Constructor\obj\Debug\net8.0\refint\Constructor.dll
+E:\code\Constructor\obj\Debug\net8.0\Constructor.pdb
+E:\code\Constructor\obj\Debug\net8.0\Constructor.genruntimeconfig.cache
+E:\code\Constructor\obj\Debug\net8.0\ref\Constructor.dll

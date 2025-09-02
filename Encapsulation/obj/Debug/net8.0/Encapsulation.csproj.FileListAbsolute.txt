@@ -1,0 +1,14 @@
+E:\code\Encapsulation\bin\Debug\net8.0\Encapsulation.exe
+E:\code\Encapsulation\bin\Debug\net8.0\Encapsulation.deps.json
+E:\code\Encapsulation\bin\Debug\net8.0\Encapsulation.runtimeconfig.json
+E:\code\Encapsulation\bin\Debug\net8.0\Encapsulation.dll
+E:\code\Encapsulation\bin\Debug\net8.0\Encapsulation.pdb
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.AssemblyInfoInputs.cache
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.AssemblyInfo.cs
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.csproj.CoreCompileInputs.cache
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.dll
+E:\code\Encapsulation\obj\Debug\net8.0\refint\Encapsulation.dll
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.pdb
+E:\code\Encapsulation\obj\Debug\net8.0\Encapsulation.genruntimeconfig.cache
+E:\code\Encapsulation\obj\Debug\net8.0\ref\Encapsulation.dll

@@ -1,0 +1,14 @@
+E:\code\Inheritance\bin\Debug\net8.0\Inheritance.exe
+E:\code\Inheritance\bin\Debug\net8.0\Inheritance.deps.json
+E:\code\Inheritance\bin\Debug\net8.0\Inheritance.runtimeconfig.json
+E:\code\Inheritance\bin\Debug\net8.0\Inheritance.dll
+E:\code\Inheritance\bin\Debug\net8.0\Inheritance.pdb
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfoInputs.cache
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfo.cs
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.csproj.CoreCompileInputs.cache
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.dll
+E:\code\Inheritance\obj\Debug\net8.0\refint\Inheritance.dll
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.pdb
+E:\code\Inheritance\obj\Debug\net8.0\Inheritance.genruntimeconfig.cache
+E:\code\Inheritance\obj\Debug\net8.0\ref\Inheritance.dll

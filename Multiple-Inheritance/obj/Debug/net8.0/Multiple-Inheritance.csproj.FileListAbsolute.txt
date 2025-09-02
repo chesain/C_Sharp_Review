@@ -1,0 +1,14 @@
+E:\code\Multiple-Inheritance\bin\Debug\net8.0\Multiple-Inheritance.exe
+E:\code\Multiple-Inheritance\bin\Debug\net8.0\Multiple-Inheritance.deps.json
+E:\code\Multiple-Inheritance\bin\Debug\net8.0\Multiple-Inheritance.runtimeconfig.json
+E:\code\Multiple-Inheritance\bin\Debug\net8.0\Multiple-Inheritance.dll
+E:\code\Multiple-Inheritance\bin\Debug\net8.0\Multiple-Inheritance.pdb
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.AssemblyInfoInputs.cache
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.AssemblyInfo.cs
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.csproj.CoreCompileInputs.cache
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.dll
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\refint\Multiple-Inheritance.dll
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.pdb
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\Multiple-Inheritance.genruntimeconfig.cache
+E:\code\Multiple-Inheritance\obj\Debug\net8.0\ref\Multiple-Inheritance.dll

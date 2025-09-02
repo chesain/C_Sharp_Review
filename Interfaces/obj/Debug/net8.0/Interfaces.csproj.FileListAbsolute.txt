@@ -1,0 +1,14 @@
+E:\code\Interfaces\bin\Debug\net8.0\Interfaces.exe
+E:\code\Interfaces\bin\Debug\net8.0\Interfaces.deps.json
+E:\code\Interfaces\bin\Debug\net8.0\Interfaces.runtimeconfig.json
+E:\code\Interfaces\bin\Debug\net8.0\Interfaces.dll
+E:\code\Interfaces\bin\Debug\net8.0\Interfaces.pdb
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.AssemblyInfoInputs.cache
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.AssemblyInfo.cs
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.csproj.CoreCompileInputs.cache
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.dll
+E:\code\Interfaces\obj\Debug\net8.0\refint\Interfaces.dll
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.pdb
+E:\code\Interfaces\obj\Debug\net8.0\Interfaces.genruntimeconfig.cache
+E:\code\Interfaces\obj\Debug\net8.0\ref\Interfaces.dll
